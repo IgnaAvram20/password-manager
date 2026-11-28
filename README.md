@@ -15,3 +15,5 @@ Un manager de parole simplu, rulat din linia de comandă, care stochează parole
 
 ## Cum am folosit AI
 Am folosit ChatGPT pentru a înțelege cum funcționează librăria `cryptography` (PBKDF2 și Fernet) și pentru a structura logica de citire/scriere a fișierului JSON.
+
+"Proiect finalizat pentru predare."
